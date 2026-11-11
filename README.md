@@ -29,6 +29,7 @@ Pour ajouter un nouveau manque d'attribution sur une carte :
     `...`
 4. **Décrivez le problème**.
     - Adresse Web, service, produit concerné
+	- le fond de plan ou service de tuiles utilisé
     - Date de prise de contact (et par quel moyen ?)
 
 ### Bonne pratique
@@ -83,6 +84,7 @@ En 2021, la Fondation OpenStreetMap a modifiée les règles concernant la mise e
 - Remplacement de la mention par celle du fournisseur de tuiles<br>
   `Mapbox`<br>
   `© Groupe AC3`<br>
+  `© Carto`<br>
   `Mapnik`
 
 - Autres<br>
